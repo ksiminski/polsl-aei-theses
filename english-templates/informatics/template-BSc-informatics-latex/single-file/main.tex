@@ -233,13 +233,18 @@
 }
 %%%%%%%%%%%%%%%%%%%%%
 
+% metadata of the PDF file
+\hypersetup{pdftitle={\Title},pdflang={en-GB}}
+
 \StrLen{\FirstNameCoauthor}[\FNCoALen]
 \ifthenelse{\FNCoALen > 0}%
 {%
 \author{\FirstNameAuthor\ \SurnameAuthor, \FirstNameCoauthor\ \SurnameCoauthor}
+\hypersetup{pdfauthor={\FirstNameAuthor\ \SurnameAuthor, \FirstNameCoauthor\ \SurnameCoauthor}}
 }%
 {%
 \author{\FirstNameAuthor\ \SurnameAuthor}
+\hypersetup{pdfauthor={\FirstNameAuthor\ \SurnameAuthor}}
 }%
 
 %%%%%%%%%%%% FANCY HEADERS %%%%%%%%%%%%%%%
